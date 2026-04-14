@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+.env.*
+# never commit personal HRV data or analysis outputs
+*.sqlite
+*.sqlite-*
+hrv_ramp_analysis/

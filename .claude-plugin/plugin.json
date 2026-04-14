@@ -1,0 +1,19 @@
+{
+  "name": "hrv-ramp-test",
+  "version": "0.1.0",
+  "description": "Personalized HR training zones from a graded ramp test using DFA α1 computed on HRV Logger RR data",
+  "author": {
+    "name": "Richard Sprague",
+    "url": "https://github.com/richardsprague"
+  },
+  "license": "MIT",
+  "keywords": [
+    "hrv",
+    "dfa-alpha1",
+    "zone-2",
+    "training-zones",
+    "ramp-test",
+    "altini",
+    "ventilatory-threshold"
+  ]
+}
